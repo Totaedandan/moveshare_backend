@@ -1,0 +1,15 @@
+# build artifacts
+bin/
+build/
+*.exe
+*.test
+
+# env / secrets
+.env
+keys/
+
+# IDE
+.vscode/
+.idea/
+.env
+.env
